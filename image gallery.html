@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegant Image Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .gallery-container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      width: 100%;
+      text-align: center;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 0 0 12px 12px;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    .gallery-item:hover .caption {
+      opacity: 1;
+    }
+
+    @media (max-width: 600px) {
+      .gallery-item img {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery-container">
+    <h1>Elegant Image Gallery</h1>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1043/600/400" alt="Beach">
+        <div class="caption">Sunny Beach</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1080/600/400" alt="Food">
+        <div class="caption">Delicious Food</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1050/600/400" alt="Technology">
+        <div class="caption">Modern Technology</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1067/600/400" alt="Flowers">
+        <div class="caption">Beautiful Flowers</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1057/600/400" alt="Travel">
+        <div class="caption">Dream Travel</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/1074/600/400" alt="Books">
+        <div class="caption">Books & Learning</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
